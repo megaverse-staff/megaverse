@@ -81,7 +81,7 @@ font-size: 30px;
 /*** ------------------------------- ***/
 /*** LISTE DES MEMBRES ------------- ***/
 
-.liste_grp_membres { background-color: none !important; position: absolute; width: 200% !important; height: 270px !important; top: -25px !important; -webkit-mask-image: url(https://i.ibb.co/SDBb2c1K/test-bg.webp); /* -webkit-mask-size: auto 180%; */ -webkit-mask-repeat: no-repeat; -webkit-mask-position: center bottom; transform: rotate(12deg); left: -50px; } 
+.liste_grp_membres { background-color: none !important; position: absolute; width: 200% !important; height: 270px !important; top: -25px !important; -webkit-mask-image: url(https://megaverse-staff.github.io/megaverse/test%20webp/mgv-svg.webp); /* -webkit-mask-size: auto 180%; */ -webkit-mask-repeat: no-repeat; -webkit-mask-position: center bottom; transform: rotate(12deg); left: -50px; } 
 .liste_grp_membres { display: block !important; } 
 .liste_grp_membres { background-color: var(--co-2); position: absolute; width: 100%; height: 260px; top: -100px; border-radius: 0 0 150px 150px; }
 
